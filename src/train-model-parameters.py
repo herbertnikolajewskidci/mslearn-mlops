@@ -12,7 +12,7 @@ from sklearn.metrics import roc_curve
 import matplotlib.pyplot as plt
 
 def main(args):
-    # read data
+    # read data changed comment
     df = get_data(args.training_data)
 
     # split data
